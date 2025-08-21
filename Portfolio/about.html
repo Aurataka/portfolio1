@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About — Gwyndolyn Severson</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Gwyndolyn Severson — front-end and marketing student in Seattle, WA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Gwyndolyn Severson</a>
+      <nav aria-label="Primary">
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a class="current" href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap panel">
+      <h1 class="page-title">About</h1>
+
+      <div class="about-grid">
+        <figure class="avatar lace">
+          <img src="Portfolio/img/headshot.png" alt="Portrait of Gwyndolyn Severson">
+        </figure>
+
+        <div class="about-body">
+          <p class="lead">
+            Moving the world forward one project at a time. While I am currently an early childhood educator, I aspire to utilize my creative passions and business knowledge so that everyone has a chance to give the world whatever it is that they do best. Ultimately, I aim to create my own stories to share with the world, but until then, I am happy helping you share yours.
+          </p>
+
+          <h2>Skills</h2>
+          <div class="cols">
+            <ul class="list">
+              <li>Semantic HTML</li>
+              <li>Modern CSS - Flex, Grid</li>
+              <li>Responsive layouts</li>
+              <li>Accessibility basics</li>
+              <li>GitHub &amp; Pages</li>
+              <li>Design systems thinking</li>
+            </ul>
+            <ul class="list">
+              <li>VS Code / Phoenix Code</li>
+              <li>GitHub Desktop</li>
+              <li>Figma</li>
+              <li>Chrome DevTools</li>
+            </ul>
+          </div>
+
+          <h2>Interests &amp; goals</h2>
+          <p>
+            I delight in bringing access to everyone. My current goals are to become a marketing lead for a creative company or studio so that I can help bring the things I love to as many people as possible. Currently I am helping small businesses gain footing in e-commerce and social media, and outside of work and school I enjoy learning every moment I can.
+          </p>
+
+          <h2>Quick facts</h2>
+          <ul class="meta">
+            <li><strong>Location:</strong> Seattle, WA</li>
+            <li><strong>Email:</strong> <a href="mailto:danielseverson@hotmail.com">danielseverson@hotmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Gwyndolyn Severson · Seattle, WA</p>
+      <p><a class="link" href="mailto:danielseverson@hotmail.com">danielseverson@hotmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

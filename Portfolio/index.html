@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gwyndolyn Severson — Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gwyndolyn Severson — tech-minded marketing student in Seattle, WA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Gwyndolyn Severson</a>
+      <nav aria-label="Primary">
+        <ul class="menu">
+          <li><a class="current" href="index.html">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <figure class="avatar lace lg">
+        <img src="Portfolio/img/headshot.jpg" alt="Portrait of Gwyndolyn Severson">
+      </figure>
+
+      <div class="hero-body">
+        <h1 class="h1">Tech-minded marketing student in Seattle, WA</h1>
+        <p class="lead">I focus on accessibility, user-friendliness, and clean layouts that scale well from phone to desktop.</p>
+
+        <div class="cta-row">
+          <a class="btn" href="portfolio.html">View portfolio</a>
+          <a class="btn ghost" href="about.html">Read about me</a>
+        </div>
+
+        <ul class="bullets">
+          <li>Semantic HTML and responsive layouts</li>
+          <li>CSS Grid and Flex</li>
+          <li>Design systems thinking</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Gwyndolyn Severson · Seattle, WA</p>
+      <p><a class="link" href="mailto:danielseverson@hotmail.com">danielseverson@hotmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

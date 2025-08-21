@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Portfolio — Gwyndolyn Severson</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected Web Projects by Gwyndolyn Severson.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Gwyndolyn Severson</a>
+      <nav aria-label="Primary">
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="current" href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap">
+      <h1 class="page-title">Web Projects</h1>
+
+      <div class="grid-cards">
+
+        <article class="card">
+          <img class="thumb" src="Portfolio/img/lab1.png" alt="Preview of Web Project 1">
+          <div class="card-body">
+            <h2 class="card-title">Web Project 1</h2>
+            <p class="card-text">Basic multi-section page using semantic HTML and a shared external stylesheet.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://aurataka.github.io/lab1/" target="_blank" rel="noopener">View</a>
+              <a class="btn ghost" href="https://github.com/aurataka/lab1" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="thumb" src="Portfolio/img/lab2.png" alt="Preview of Web Project 2">
+          <div class="card-body">
+            <h2 class="card-title">Web Project 2</h2>
+            <p class="card-text">Responsive layout with Flexbox and Grid. Navigation adapts for small screens and content reflows cleanly.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://aurataka.github.io/lab2/" target="_blank" rel="noopener">View</a>
+              <a class="btn ghost" href="https://github.com/aurataka/lab2" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="thumb" src="Portfolio/img/lab3.png" alt="Preview of Web Project 3">
+          <div class="card-body">
+            <h2 class="card-title">Web Project 3</h2>
+            <p class="card-text">Multi-section page with image placement and simple layout patterns. Practice with floats and clearing.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://aurataka.github.io/lab3/" target="_blank" rel="noopener">View</a>
+              <a class="btn ghost" href="https://github.com/aurataka/lab3" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="thumb" src="Portfolio/img/lab4.png" alt="Preview of Web Project 4">
+          <div class="card-body">
+            <h2 class="card-title">Web Project 4</h2>
+            <p class="card-text">Favorite City page (Tokyo). Captions, internal links, and consistent spacing make a clear, scannable guide.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://aurataka.github.io/lab4/" target="_blank" rel="noopener">View</a>
+              <a class="btn ghost" href="https://github.com/aurataka/lab4" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="thumb" src="Portfolio/img/lab5.png" alt="Preview of Web Project 5">
+          <div class="card-body">
+            <h2 class="card-title">Web Project 5</h2>
+            <p class="card-text">Three-page e-book using public-domain text and images (Alice in Wonderland) with chapter navigation.</p>
+            <div class="card-actions">
+              <a class="btn" href="https://aurataka.github.io/lab5/" target="_blank" rel="noopener">View</a>
+              <a class="btn ghost" href="https://github.com/aurataka/lab5" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Gwyndolyn Severson · Seattle, WA</p>
+      <p><a class="link" href="mailto:danielseverson@hotmail.com">danielseverson@hotmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
